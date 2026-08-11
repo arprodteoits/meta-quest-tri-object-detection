@@ -1490,8 +1490,62 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3638038920249445189, guid: 56d444b9edf5c9f46a47840cde4328bf, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4700737387395141124}
+    - targetCorrespondingSourceObject: {fileID: 3638038920249445189, guid: 56d444b9edf5c9f46a47840cde4328bf, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4700737387395141123}
   m_SourcePrefab: {fileID: 100100000, guid: 56d444b9edf5c9f46a47840cde4328bf, type: 3}
+--- !u!1 &4700737387395141122 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3638038920249445189, guid: 56d444b9edf5c9f46a47840cde4328bf, type: 3}
+  m_PrefabInstance: {fileID: 4700737387395141121}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &4700737387395141123
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4700737387395141122}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef18f84fd6c4d52498a76347a008be72, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DetectionManager
+  inferenceManager: {fileID: 0}
+  minimumConfidence: 0.5
+  maximumDetections: 20
+  detectionPrefab: {fileID: 0}
+  detectionParent: {fileID: 0}
+  showBoundingBox: 1
+  showLabel: 1
+  showConfidence: 1
+  showDebugLog: 1
+--- !u!114 &4700737387395141124
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4700737387395141122}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ed622058d3dc1643a55549eff6286ae, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InferenceManager
+  modelAsset: {fileID: 0}
+  inputTexture: {fileID: 0}
+  inputWidth: 640
+  inputHeight: 640
+  confidenceThreshold: 0.5
+  iouThreshold: 0.45
+  maxDetections: 20
+  runOnStart: 1
+  runContinuously: 1
+  showDebugLog: 1
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
